@@ -1,0 +1,44 @@
+[
+  {
+    "lcsc": "C7593",
+    "page": "https://www.ti.com/cn/lit/ds/symlink/sa555.pdf",
+    "pdf": "https://www.ti.com/cn/lit/ds/symlink/sa555.pdf",
+    "bytes": 2522714,
+    "path": "data/datasheets/C7593.pdf"
+  },
+  {
+    "lcsc": "C7955",
+    "page": "https://item.szlcsc.com/datasheet/LM393DR2G/8432.html",
+    "pdf": "https://atta.szlcsc.com/upload/public/pdf/source/20140815/1457707223499.pdf",
+    "bytes": 113977,
+    "path": "data/datasheets/C7955.pdf"
+  },
+  {
+    "lcsc": "C6186",
+    "page": "https://item.szlcsc.com/datasheet/AMS1117-3.3/6652.html",
+    "pdf": "https://atta.szlcsc.com/upload/public/pdf/source/20180727/C6186_7A095716F0823C02F1997A905E26C086.pdf",
+    "bytes": 95151,
+    "path": "data/datasheets/C6186.pdf"
+  },
+  {
+    "lcsc": "C2977777",
+    "page": "https://item.szlcsc.com/datasheet/CH340N/3390257.html",
+    "pdf": "https://atta.szlcsc.com/upload/public/pdf/source/20250604/33626338A5406B1E2A8163A86C0531AF.pdf",
+    "bytes": 233534,
+    "path": "data/datasheets/C2977777.pdf"
+  },
+  {
+    "lcsc": "C14663",
+    "page": "https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html",
+    "pdf": "https://atta.szlcsc.com/upload/public/pdf/source/20250214/096C4C206003071F5D32E5F0D8E7F8DF.pdf",
+    "bytes": 1131214,
+    "path": "data/datasheets/C14663.pdf"
+  },
+  {
+    "lcsc": "C15850",
+    "page": "https://item.szlcsc.com/datasheet/CL21A106KAYNNNE/16532.html",
+    "pdf": "https://atta.szlcsc.com/upload/public/pdf/source/20160218/1457707763339.pdf",
+    "bytes": 7856403,
+    "path": "data/datasheets/C15850.pdf"
+  }
+]

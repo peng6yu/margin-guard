@@ -1,0 +1,69 @@
+{
+  "part": "C2977777",
+  "manufacturer_part": "CH340N",
+  "category": "usb_bridge",
+  "manufacturer": "WCH",
+  "datasheet_file": "data/datasheets/C2977777.pdf",
+  "pins": {
+    "VCC": {
+      "vin_abs_max": {
+        "value": 6.0,
+        "unit": "V",
+        "source": {
+          "doc": "CH340 手册（一）USB 转串口芯片 CH340，版本 3D，https://wch.cn",
+          "page": 5,
+          "table": "6.1 绝对最大值",
+          "excerpt": "VCC 电源电压（VCC 接电源，GND 接地） 最小值 -0.5 最大值 6.0 V"
+        }
+      },
+      "vin_rec_min": {
+        "value": 4.0,
+        "unit": "V",
+        "source": {
+          "doc": "CH340 手册（一）USB 转串口芯片 CH340，版本 3D，https://wch.cn",
+          "page": 5,
+          "table": "6.2 5V 电气参数（测试条件：TA=25℃，VCC=5V）",
+          "excerpt": "VCC 电源电压 V3 引脚仅外接电容，不连 VCC 最小值 4.0 典型值 5 最大值 5.3 V"
+        }
+      },
+      "vin_rec_max": {
+        "value": 5.3,
+        "unit": "V",
+        "source": {
+          "doc": "CH340 手册（一）USB 转串口芯片 CH340，版本 3D，https://wch.cn",
+          "page": 5,
+          "table": "6.2 5V 电气参数（测试条件：TA=25℃，VCC=5V）",
+          "excerpt": "VCC 电源电压 V3 引脚仅外接电容，不连 VCC 最小值 4.0 典型值 5 最大值 5.3 V"
+        }
+      },
+      "decoupling_min": {
+        "value": 0.1e-6,
+        "unit": "F",
+        "source": {
+          "doc": "CH340 手册（一）USB 转串口芯片 CH340，版本 3D，https://wch.cn",
+          "page": 2,
+          "table": "4、引脚 - 引脚说明",
+          "excerpt": "VCC 电源正电源输入端，需要外接 0.1uF 电源退耦电容"
+        }
+      }
+    },
+    "V3": {
+      "decoupling_min": {
+        "value": 0.1e-6,
+        "unit": "F",
+        "source": {
+          "doc": "CH340 手册（一）USB 转串口芯片 CH340，版本 3D，https://wch.cn",
+          "page": 2,
+          "table": "4、引脚 - 引脚说明",
+          "excerpt": "V3 电源 在 5V 电源电压时外接容量为 0.1uF 退耦电容"
+        }
+      }
+    }
+  },
+  "notes": [
+    "6.1 绝对最大值对全部 CH340 型号通用（含 CH340N）。VIO 输入/输出引脚上的电压为 -0.5 ~ VCC+0.5 V，随供电变化，当前 schema 无法表达条件式上限。",
+    "6.2 是 5V 供电工况；3.3V 供电时 VCC 范围为 3.1~3.6V（见 6.3）。本条目 vin_rec_min 取 5V 工况，代表「接 5V 电源」的典型用法。",
+    "CH340N 为 SOP-8 封装，绝对最大表中未按封装区分。",
+    "V3 引脚（8 号）在 5V 供电时只需外接 0.1uF 退耦电容，不可作为电源输入；3.3V 供电时接 3.3V 电源。"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "part": "C14663",
+  "manufacturer_part": "CC0603KRX7R9BB104",
+  "category": "capacitor",
+  "manufacturer": "YAGEO",
+  "datasheet_file": "data/datasheets/C14663.pdf",
+  "parameters": {
+    "capacitance": {
+      "value": 100e-9,
+      "unit": "F",
+      "source": {
+        "doc": "YAGEO Surface-Mount Ceramic Multilayer Capacitors X7R 6.3V to 250V (V.26, 2024-11-19)",
+        "page": 2,
+        "table": "ORDERING INFORMATION - (5) CAPACITANCE VALUE",
+        "excerpt": "104 = 10 x 10^4 = 100,000 pF = 100 nF；料号 CC0603KRX7R9BB104 末三位 104"
+      }
+    },
+    "voltage_rating": {
+      "value": 50.0,
+      "unit": "V",
+      "source": {
+        "doc": "YAGEO Surface-Mount Ceramic Multilayer Capacitors X7R 6.3V to 250V (V.26, 2024-11-19)",
+        "page": 2,
+        "table": "ORDERING INFORMATION - (4) RATED VOLTAGE",
+        "excerpt": "9 = 50 V；料号 CC0603KRX7R9BB104 在该位为 9"
+      }
+    },
+    "tolerance": {
+      "value": 10.0,
+      "unit": "%",
+      "source": {
+        "doc": "YAGEO Surface-Mount Ceramic Multilayer Capacitors X7R 6.3V to 250V (V.26, 2024-11-19)",
+        "page": 2,
+        "table": "ORDERING INFORMATION - (2) TOLERANCE",
+        "excerpt": "K = ± 10%"
+      }
+    }
+  },
+  "pins": {},
+  "notes": [
+    "介质为 X7R（料号中的 X7R 段）。",
+    "**DC-Bias 曲线缺失**：该通用规格书只有温度特性（Fig.6），不含偏压-容值曲线。规则 B 需要另行获取厂商的 DC Bias Characteristics 文档或在线曲线工具数据。本条已在 2026-12-04 核实，不编造数据。",
+    "立创页面标注的 Voltage Rating 为 50V，与料号解码一致。"
+  ]
+}

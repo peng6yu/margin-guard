@@ -1,0 +1,42 @@
+{
+  "part": "C7593",
+  "manufacturer_part": "NE555DR",
+  "category": "timer",
+  "manufacturer": "TI",
+  "datasheet": "https://www.ti.com/cn/lit/ds/symlink/sa555.pdf",
+  "datasheet_file": "data/datasheets/C7593.pdf",
+  "pins": {
+    "VCC": {
+      "vin_abs_max": {
+        "value": 18.0,
+        "unit": "V",
+        "source": {
+          "doc": "NA555, NE555, SA555, SE555 datasheet (ZHCSMS9K, REVISED MARCH 2026)",
+          "page": 4,
+          "table": "5.1 绝对最大额定值",
+          "excerpt": "VCC 电源电压(2) ... 最大值 18 V"
+        }
+      },
+      "vin_rec_min": {
+        "value": 4.5,
+        "unit": "V",
+        "source": {
+          "doc": "NA555, NE555, SA555, SE555 datasheet (ZHCSMS9K, REVISED MARCH 2026)",
+          "page": 4,
+          "table": "5.3 建议运行条件",
+          "excerpt": "NA555、NE555、SA555 VCC 电源电压 最小值 4.5 最大值 16 V"
+        }
+      },
+      "vin_rec_max": {
+        "value": 16.0,
+        "unit": "V",
+        "source": {
+          "doc": "NA555, NE555, SA555, SE555 datasheet (ZHCSMS9K, REVISED MARCH 2026)",
+          "page": 4,
+          "table": "5.3 建议运行条件",
+          "excerpt": "NA555、NE555、SA555 VCC 电源电压 最小值 4.5 最大值 16 V"
+        }
+      }
+    }
+  }
+}

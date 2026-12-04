@@ -1,0 +1,57 @@
+{
+  "part": "C15850",
+  "manufacturer_part": "CL21A106KAYNNNE",
+  "category": "capacitor",
+  "manufacturer": "SAMSUNG ELECTRO-MECHANICS",
+  "datasheet_file": "data/datasheets/C15850.pdf",
+  "parameters": {
+    "capacitance": {
+      "value": 10e-6,
+      "unit": "F",
+      "source": {
+        "doc": "SAMSUNG MLCC Catalog, November 2015",
+        "page": 21,
+        "table": "Product Lineup (Standard & High Capacitors-X5R)",
+        "excerpt": "26 CL21A106KAYNNN  10 ㎌  25  10%  1.45"
+      }
+    },
+    "voltage_rating": {
+      "value": 25.0,
+      "unit": "V",
+      "source": {
+        "doc": "SAMSUNG MLCC Catalog, November 2015",
+        "page": 21,
+        "table": "Product Lineup (Standard & High Capacitors-X5R) - Rated Voltage (Vdc) 列",
+        "excerpt": "CL21A106KAYNNN 额定电压列 = 25 (Vdc)"
+      }
+    },
+    "voltage_rating_code_check": {
+      "value": 25.0,
+      "unit": "V",
+      "source": {
+        "doc": "SAMSUNG MLCC Catalog, November 2015",
+        "page": 4,
+        "table": "Part Numbering System - 6. RATED VOLTAGE CODE",
+        "excerpt": "A = 25V；料号 CL21A106KAYNNN 第 6 位为 A"
+      }
+    },
+    "tolerance": {
+      "value": 10.0,
+      "unit": "%",
+      "source": {
+        "doc": "SAMSUNG MLCC Catalog, November 2015",
+        "page": 21,
+        "table": "Product Lineup (Standard & High Capacitors-X5R) - Capacitance Tolerance 列",
+        "excerpt": "CL21A106KAYNNN 容差列 = 10%"
+      }
+    }
+  },
+  "pins": {},
+  "notes": [
+    "介质 X5R（料号第 3 位 A）。注意与 X7R 的区别：X5R 工作温度 -55~+85℃，X7R 为 -55~+125℃，容值随温度变化也更大。",
+    "料号 CL21A106KAYNNNE 的后缀 E 是包装/特殊代码，目录中的基准料号是 CL21A106KAYNNN，电气参数相同。",
+    "封装 0805（料号第 2 段 21 = 2012 公制 / 0805 英制）。",
+    "**DC-Bias 曲线缺失**：该目录只列容值/耐压/容差，无偏压-容值曲线。规则 B 需另取 Samsung 的 DC Bias 数据。已在 2026-12-04 核实，不编造。",
+    "voltage_rating 与 voltage_rating_code_check 是同一条数据的两个独立出处（产品表 + 料号解码规则），交叉验证一致。"
+  ]
+}

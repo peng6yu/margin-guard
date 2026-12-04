@@ -1,0 +1,91 @@
+{
+  "part": "C6186",
+  "manufacturer_part": "AMS1117-3.3",
+  "category": "ldo",
+  "manufacturer": "Advanced Monolithic Systems",
+  "datasheet_file": "data/datasheets/C6186.pdf",
+  "parameters": {
+    "vout": {
+      "value": 3.3,
+      "unit": "V",
+      "source": {
+        "doc": "AMS1117 1A LOW DROPOUT VOLTAGE REGULATOR",
+        "page": 1,
+        "table": "FEATURES",
+        "excerpt": "Three Terminal Adjustable or Fixed Voltages 1.5V, 1.8V, 2.5V, 2.85V, 3.3V and 5.0V"
+      }
+    },
+    "iout_max": {
+      "value": 1.0,
+      "unit": "A",
+      "source": {
+        "doc": "AMS1117 1A LOW DROPOUT VOLTAGE REGULATOR",
+        "page": 1,
+        "table": "GENERAL DESCRIPTION",
+        "excerpt": "designed to provide up to 1A output current"
+      }
+    },
+    "dropout_max": {
+      "value": 1.3,
+      "unit": "V",
+      "condition": {"IOUT": "0.8A", "note": "datasheet Note 4：超过 0.8A 时 dropout 更高"},
+      "source": {
+        "doc": "AMS1117 1A LOW DROPOUT VOLTAGE REGULATOR",
+        "page": 6,
+        "table": "ELECTRICAL CHARACTERISTICS - Dropout Voltage",
+        "excerpt": "Dropout Voltage (VIN - VOUT) AMS1117-1.5/-1.8/-2.5/-2.85/-3.3/-5.0  dVOUT, dVREF = 1%, IOUT = 0.8A (Note 4)  1.1  1.3  V"
+      }
+    },
+    "dropout_condition_iout": {
+      "value": 0.8,
+      "unit": "A",
+      "source": {
+        "doc": "AMS1117 1A LOW DROPOUT VOLTAGE REGULATOR",
+        "page": 6,
+        "table": "ELECTRICAL CHARACTERISTICS - Dropout Voltage 表注 Note 4",
+        "excerpt": "Note 4: Dropout voltage is specified up to 0.8A load. For currents over 0.8A dropout will be higher"
+      }
+    },
+    "cout_min": {
+      "value": 22e-6,
+      "unit": "F",
+      "source": {
+        "doc": "AMS1117 1A LOW DROPOUT VOLTAGE REGULATOR",
+        "page": 4,
+        "table": "APPLICATION INFORMATION - Output Capacitor",
+        "excerpt": "The circuit design used in the AMS1117 series requires the use of an output capacitor as part of the device frequency compensation. The addition of 22µF solid tantalum on the output will ensure stability for all operating conditions."
+      }
+    }
+  },
+  "pins": {
+    "VIN": {
+      "vin_abs_max": {
+        "value": 15.0,
+        "unit": "V",
+        "source": {
+          "doc": "AMS1117 1A LOW DROPOUT VOLTAGE REGULATOR",
+          "page": 3,
+          "table": "ABSOLUTE MAXIMUM RATINGS",
+          "excerpt": "Input Voltage 15V"
+        }
+      }
+    },
+    "VOUT": {
+      "vin_abs_max": {
+        "value": 15.0,
+        "unit": "V",
+        "source": {
+          "doc": "AMS1117 1A LOW DROPOUT VOLTAGE REGULATOR",
+          "page": 3,
+          "table": "ABSOLUTE MAXIMUM RATINGS",
+          "excerpt": "Input Voltage 15V；VOUT 是芯片输出脚，反向耐压由同一绝对最大额定表中的 Input Voltage 覆盖"
+        }
+      }
+    }
+  },
+  "notes": [
+    "dropout 是在 0.8A 条件下测的；电流更大时 dropout 更高。规则 C 需要按实际电流做修正。",
+    "AMS1117 的绝对最大输入 15V，比常见 12V 输入的余量只有 3V。",
+    "cout_min 是**稳定性要求**，不是去耦要求：小于 22µF 会振荡，不是「性能下降」。datasheet 原文要求 solid tantalum，实际用 MLCC 时需另查厂商应用笔记（MLCC 的 ESR 过低可能导致环路不稳）。这条无法用单纯容值判定，规则 B 只能检查容量下限，介质/ESR 需人工复核。"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "part": "C7955",
+  "manufacturer_part": "LM393DR2G",
+  "category": "comparator",
+  "manufacturer": "onsemi",
+  "datasheet_file": "data/datasheets/C7955.pdf",
+  "pins": {
+    "VCC": {
+      "vin_abs_max": {
+        "value": 36.0,
+        "unit": "V",
+        "source": {
+          "doc": "LM393, LM293, LM2903, LM2903V, NCV2903, NCV2903V datasheet (LM393/D Rev.25)",
+          "page": 2,
+          "table": "MAXIMUM RATINGS",
+          "excerpt": "Power Supply Voltage  VCC  +36 or ±18  V"
+        }
+      }
+    },
+    "IN+": {
+      "vin_abs_max": {
+        "value": 36.0,
+        "unit": "V",
+        "depends_on": "VCC",
+        "source": {
+          "doc": "LM393, LM293, LM2903, LM2903V, NCV2903, NCV2903V datasheet (LM393/D Rev.25)",
+          "page": 2,
+          "table": "MAXIMUM RATINGS - Input Common Mode Voltage Range (Note 1)",
+          "excerpt": "Input Common Mode Voltage Range (Note 1)  VICR  −0.3 to +36  V。表注 1：For supply voltages less than 36 V, the absolute maximum input voltage is equal to the supply voltage."
+        }
+      }
+    },
+    "IN-": {
+      "vin_abs_max": {
+        "value": 36.0,
+        "unit": "V",
+        "depends_on": "VCC",
+        "source": {
+          "doc": "LM393, LM293, LM2903, LM2903V, NCV2903, NCV2903V datasheet (LM393/D Rev.25)",
+          "page": 2,
+          "table": "MAXIMUM RATINGS - Input Common Mode Voltage Range (Note 1)",
+          "excerpt": "Input Common Mode Voltage Range (Note 1)  VICR  −0.3 to +36  V。表注 1：For supply voltages less than 36 V, the absolute maximum input voltage is equal to the supply voltage."
+        }
+      }
+    }
+  },
+  "notes": [
+    "输入引脚的真实约束是 Note 1：供电低于 36V 时，绝对最大输入电压等于供电电压。已用 depends_on=VCC 标记，规则 A 对这两个引脚会报「无法判定」而不是按静态 36V 放行——宁可漏报也不误报。",
+    "差分输入电压最大 36V（VIDR）。",
+    "VCC 引脚本身无 depends_on，36V 是真正的无条件上限。"
+  ]
+}
