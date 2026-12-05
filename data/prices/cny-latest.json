@@ -1,0 +1,251 @@
+{
+  "fetched_at": "2026-12-05",
+  "currency": "CNY",
+  "source": "https://pro.lceda.cn/api/eda/product/search",
+  "parts": {
+    "C15850": {
+      "code": "C15850",
+      "model": "CL21A106KAYNNNE",
+      "package": "0805",
+      "stock": 67345,
+      "ladder": [
+        {
+          "from": 20,
+          "to": 180,
+          "cny": 0.1349
+        },
+        {
+          "from": 200,
+          "to": 580,
+          "cny": 0.1015
+        },
+        {
+          "from": 600,
+          "to": 1980,
+          "cny": 0.0866
+        },
+        {
+          "from": 2000,
+          "to": 9980,
+          "cny": 0.0755
+        },
+        {
+          "from": 10000,
+          "to": 19980,
+          "cny": 0.071
+        },
+        {
+          "from": 20000,
+          "to": null,
+          "cny": 0.068
+        }
+      ],
+      "datasheet": "/upload/public/pdf/source/20160218/1457707763339.pdf",
+      "snapshot_date": "2026-12-05"
+    },
+    "C7955": {
+      "code": "C7955",
+      "model": "LM393DR2G",
+      "package": "SOIC-8",
+      "stock": "17144",
+      "ladder": [
+        {
+          "from": 10,
+          "to": 90,
+          "cny": 0.3497
+        },
+        {
+          "from": 100,
+          "to": 290,
+          "cny": 0.2819
+        },
+        {
+          "from": 300,
+          "to": 2490,
+          "cny": 0.247
+        },
+        {
+          "from": 2500,
+          "to": 4990,
+          "cny": 0.1795
+        },
+        {
+          "from": 5000,
+          "to": 9990,
+          "cny": 0.1695
+        },
+        {
+          "from": 10000,
+          "to": null,
+          "cny": 0.1627
+        }
+      ],
+      "datasheet": "/upload/public/pdf/source/20140815/1457707223499.pdf",
+      "category": "比较器",
+      "onsale": null,
+      "has_stock": null,
+      "snapshot_date": "2026-12-05",
+      "source": "https://pro.lceda.cn/api/eda/product/search"
+    },
+    "C6186": {
+      "code": "C6186",
+      "model": "AMS1117-3.3",
+      "package": "SOT-223",
+      "stock": 97349,
+      "ladder": [
+        {
+          "from": 5,
+          "to": 45,
+          "cny": 1.2297
+        },
+        {
+          "from": 50,
+          "to": 145,
+          "cny": 0.952
+        },
+        {
+          "from": 150,
+          "to": 495,
+          "cny": 0.8165
+        },
+        {
+          "from": 500,
+          "to": 2495,
+          "cny": 0.6955
+        },
+        {
+          "from": 2500,
+          "to": 4995,
+          "cny": 0.6623
+        },
+        {
+          "from": 5000,
+          "to": null,
+          "cny": 0.6424
+        }
+      ],
+      "datasheet": "/upload/public/pdf/source/20180727/C6186_7A095716F0823C02F1997A905E26C086.pdf",
+      "snapshot_date": "2026-12-05"
+    },
+    "C14663": {
+      "code": "C14663",
+      "model": "CC0603KRX7R9BB104",
+      "package": "0603",
+      "stock": 40,
+      "ladder": [
+        {
+          "from": 100,
+          "to": 900,
+          "cny": 0.0311
+        },
+        {
+          "from": 1000,
+          "to": 3900,
+          "cny": 0.0237
+        },
+        {
+          "from": 4000,
+          "to": 7900,
+          "cny": 0.0196
+        },
+        {
+          "from": 8000,
+          "to": 47900,
+          "cny": 0.0171
+        },
+        {
+          "from": 48000,
+          "to": 99900,
+          "cny": 0.015
+        },
+        {
+          "from": 100000,
+          "to": null,
+          "cny": 0.0139
+        }
+      ],
+      "datasheet": "/upload/public/pdf/source/20250214/096C4C206003071F5D32E5F0D8E7F8DF.pdf",
+      "snapshot_date": "2026-12-05"
+    },
+    "C7593": {
+      "code": "C7593",
+      "model": "NE555DR",
+      "package": "SOIC-8",
+      "stock": 16296,
+      "ladder": [
+        {
+          "from": 5,
+          "to": 45,
+          "cny": 0.6449
+        },
+        {
+          "from": 50,
+          "to": 145,
+          "cny": 0.5082
+        },
+        {
+          "from": 150,
+          "to": 495,
+          "cny": 0.4379
+        },
+        {
+          "from": 500,
+          "to": 2495,
+          "cny": 0.38
+        },
+        {
+          "from": 2500,
+          "to": 4995,
+          "cny": 0.3598
+        },
+        {
+          "from": 5000,
+          "to": null,
+          "cny": 0.3461
+        }
+      ],
+      "datasheet": "https://www.ti.com/cn/lit/ds/symlink/sa555.pdf",
+      "snapshot_date": "2026-12-05"
+    },
+    "C2977777": {
+      "code": "C2977777",
+      "model": "CH340N",
+      "package": "SOP-8",
+      "stock": 8749,
+      "ladder": [
+        {
+          "from": 1,
+          "to": 9,
+          "cny": 3.64
+        },
+        {
+          "from": 10,
+          "to": 29,
+          "cny": 3.05
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "cny": 2.64
+        },
+        {
+          "from": 100,
+          "to": 499,
+          "cny": 2.3
+        },
+        {
+          "from": 500,
+          "to": 999,
+          "cny": 2.12
+        },
+        {
+          "from": 1000,
+          "to": null,
+          "cny": 2.06
+        }
+      ],
+      "datasheet": "/upload/public/pdf/source/20250604/33626338A5406B1E2A8163A86C0531AF.pdf",
+      "snapshot_date": "2026-12-05"
+    }
+  }
+}

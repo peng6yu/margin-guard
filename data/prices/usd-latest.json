@@ -1,0 +1,245 @@
+{
+  "fetched_at": "2026-12-05",
+  "parts": [
+    {
+      "product_code": "C14663",
+      "ok": true,
+      "model": "CC0603KRX7R9BB104",
+      "package": "0603",
+      "category": "Passives, Capacitors",
+      "stock": {
+        "total": 5300,
+        "ship_immediately": 5300
+      },
+      "currency": "USD",
+      "price_ladder": [
+        {
+          "qty": 100,
+          "usd": 0.0052
+        },
+        {
+          "qty": 1000,
+          "usd": 0.004
+        },
+        {
+          "qty": 4000,
+          "usd": 0.0033
+        },
+        {
+          "qty": 8000,
+          "usd": 0.0029
+        },
+        {
+          "qty": 48000,
+          "usd": 0.0025
+        },
+        {
+          "qty": 100000,
+          "usd": 0.0024
+        }
+      ],
+      "min_buy": 100,
+      "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C14663"
+    },
+    {
+      "product_code": "C15850",
+      "ok": true,
+      "model": "CL21A106KAYNNNE",
+      "package": "0805",
+      "category": "Passives, Capacitors",
+      "stock": {
+        "total": 1352560,
+        "ship_immediately": 1352560
+      },
+      "currency": "USD",
+      "price_ladder": [
+        {
+          "qty": 20,
+          "usd": 0.0224
+        },
+        {
+          "qty": 200,
+          "usd": 0.0168
+        },
+        {
+          "qty": 600,
+          "usd": 0.0144
+        },
+        {
+          "qty": 2000,
+          "usd": 0.0125
+        },
+        {
+          "qty": 10000,
+          "usd": 0.0118
+        },
+        {
+          "qty": 20000,
+          "usd": 0.0113
+        }
+      ],
+      "min_buy": 20,
+      "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C15850"
+    },
+    {
+      "product_code": "C2977777",
+      "ok": true,
+      "model": "CH340N",
+      "package": "SOP-8",
+      "category": "Integrated Circuits (ICs), Interface",
+      "stock": {
+        "total": 8697,
+        "ship_immediately": 8697
+      },
+      "currency": "USD",
+      "price_ladder": [
+        {
+          "qty": 1,
+          "usd": 0.6021
+        },
+        {
+          "qty": 10,
+          "usd": 0.5045
+        },
+        {
+          "qty": 30,
+          "usd": 0.4367
+        },
+        {
+          "qty": 100,
+          "usd": 0.3805
+        },
+        {
+          "qty": 500,
+          "usd": 0.3507
+        },
+        {
+          "qty": 1000,
+          "usd": 0.3408
+        }
+      ],
+      "min_buy": 1,
+      "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/a3b2ca2c7638da2635df3f5b1d90bcc0.pdf?productCode=C2977777"
+    },
+    {
+      "product_code": "C6186",
+      "ok": true,
+      "model": "AMS1117-3.3",
+      "package": "SOT-223",
+      "category": "Integrated Circuits (ICs), Power Management (PMIC)",
+      "stock": {
+        "total": 487045,
+        "ship_immediately": 487045
+      },
+      "currency": "USD",
+      "price_ladder": [
+        {
+          "qty": 5,
+          "usd": 0.2032
+        },
+        {
+          "qty": 50,
+          "usd": 0.1574
+        },
+        {
+          "qty": 150,
+          "usd": 0.135
+        },
+        {
+          "qty": 500,
+          "usd": 0.115
+        },
+        {
+          "qty": 2500,
+          "usd": 0.1095
+        },
+        {
+          "qty": 5000,
+          "usd": 0.1062
+        }
+      ],
+      "min_buy": 5,
+      "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/e6935943fc6b1bbf350a1a0f3e90dc4a.pdf?productCode=C6186"
+    },
+    {
+      "product_code": "C7593",
+      "ok": true,
+      "model": "NE555DR",
+      "package": "SOIC-8",
+      "category": "Integrated Circuits (ICs), Clock/Timing",
+      "stock": {
+        "total": 81480,
+        "ship_immediately": 81480
+      },
+      "currency": "USD",
+      "price_ladder": [
+        {
+          "qty": 5,
+          "usd": 0.1069
+        },
+        {
+          "qty": 50,
+          "usd": 0.0842
+        },
+        {
+          "qty": 150,
+          "usd": 0.0726
+        },
+        {
+          "qty": 500,
+          "usd": 0.063
+        },
+        {
+          "qty": 2500,
+          "usd": 0.0596
+        },
+        {
+          "qty": 5000,
+          "usd": 0.0574
+        }
+      ],
+      "min_buy": 5,
+      "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/351bc9dfa58444c8ac1abb0fb5d36ad8.pdf?productCode=C7593"
+    },
+    {
+      "product_code": "C7955",
+      "ok": true,
+      "model": "LM393DR2G",
+      "package": "SOIC-8",
+      "category": "Integrated Circuits (ICs), Linear",
+      "stock": {
+        "total": 171440,
+        "ship_immediately": 171440
+      },
+      "currency": "USD",
+      "price_ladder": [
+        {
+          "qty": 10,
+          "usd": 0.0579
+        },
+        {
+          "qty": 100,
+          "usd": 0.0467
+        },
+        {
+          "qty": 300,
+          "usd": 0.0409
+        },
+        {
+          "qty": 2500,
+          "usd": 0.0297
+        },
+        {
+          "qty": 5000,
+          "usd": 0.0281
+        },
+        {
+          "qty": 10000,
+          "usd": 0.027
+        }
+      ],
+      "min_buy": 10,
+      "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/0a7f69005bd54ef2bf3e8b1a5a2f8965.pdf?productCode=C7955"
+    }
+  ]
+}
