@@ -1,0 +1,400 @@
+[
+  {
+    "wd": "AMS1117",
+    "total": 290,
+    "devices": [
+      {
+        "uuid": "bf99809ca82c4beda38006a9b6ba7464",
+        "title": "ams1117",
+        "displayTitle": "AMS1117",
+        "description": "",
+        "attributes": {
+          "Name": "",
+          "Designator": "U?",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "2a51cfda67624c33addf6e3669e076f1",
+          "Footprint": "a4fd29566f9f4e93a20b3cb8e3ee005f",
+          "3D Model": "925194bf9823436183a3e0b978a8d076|0819f05c4eef4c71ace90d822a990e87",
+          "3D Model Title": "SOT-223-4P_L6.5-W3.5-H1.6-LS7.0-P2.30",
+          "3D Model Transform": "279.84,255.85,68.86,90,0,0,0,0,0",
+          "Description": ""
+        },
+        "symbol": {
+          "uuid": "2a51cfda67624c33addf6e3669e076f1",
+          "title": "ams1117_old",
+          "displayTitle": "AMS1117_OLD"
+        },
+        "footprint": {
+          "uuid": "a4fd29566f9f4e93a20b3cb8e3ee005f",
+          "title": "sot_223",
+          "displayTitle": "SOT_223"
+        }
+      },
+      {
+        "uuid": "5a8aa3424b6a49be9a19964988634f7e",
+        "title": "ams1117-1.5fr(gmic)",
+        "displayTitle": "AMS1117-1.5FR(GMIC)",
+        "description": "输出极性:正极;工作电压:15V;输出电压:1.5V;输出电流:1A;输出类型:固定;",
+        "attributes": {
+          "LCSC Part Name": "AMS1117-1.5FR(GMIC)",
+          "Supplier Part": "C55072340",
+          "Manufacturer": "GMIC(绿微)",
+          "Manufacturer Part": "AMS1117-1.5FR(GMIC)",
+          "Supplier Footprint": "SOT-89",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/AMS1117-1.5FR(GMIC)/58706410.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "809fc88e9dd64553ab1a772979dac199",
+          "Designator": "U?",
+          "Footprint": "d7cf8dcfb79b4cb7b48a1c01ff452520",
+          "3D Model": "13a61ebef0f84f538eafb98eafc62ef6",
+          "3D Model Title": "SOT-89-3_L4.3-W2.3-P1.50-LS4.3-BR",
+          "3D Model Transform": "161.22,177.165,0,0,0,0,-13.11,0,0",
+          "Output Configuration": "正极",
+          "Voltage - Supply": "15V",
+          "Output Voltage": "1.5V",
+          "Output Current": "1A",
+          "standby current": "4mA",
+          "Features": "过流保护；热关断",
+          "Operating Temperature": "-40℃~+125℃",
+          "Output Type": "固定",
+          "Name": "={Manufacturer Part}",
+          "Description": "输出极性:正极;工作电压:15V;输出电压:1.5V;输出电流:1A;输出类型:固定;"
+        },
+        "symbol": {
+          "uuid": "809fc88e9dd64553ab1a772979dac199",
+          "title": "ams1117-1.5fr(gmic)",
+          "displayTitle": "AMS1117-1.5FR(GMIC)"
+        },
+        "footprint": {
+          "uuid": "d7cf8dcfb79b4cb7b48a1c01ff452520",
+          "title": "sot-89-3_l4.3-w2.3-p1.50-ls4.3-br",
+          "displayTitle": "SOT-89-3_L4.3-W2.3-P1.50-LS4.3-BR"
+        }
+      },
+      {
+        "uuid": "675bb51cd03f437293ffe3e602b42993",
+        "title": "ams1117_c9900161173",
+        "displayTitle": "AMS1117_C9900161173",
+        "description": "",
+        "attributes": {
+          "LCSC Part Name": "AMS1117",
+          "Supplier Part": "C9900161173",
+          "Manufacturer": "",
+          "Manufacturer Part": "AMS1117",
+          "Supplier Footprint": "SOT-89-3",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "a0c24184a3d84d69b3b0f409f2c297f4",
+          "Designator": "U?",
+          "Footprint": "4c67a5ea5093482eb1aecdb8cf35b93c",
+          "3D Model": "925194bf9823436183a3e0b978a8d076",
+          "3D Model Title": "SOT-223-4P_L6.5-W3.5-H1.6-LS7.0-P2.30",
+          "3D Model Transform": "279.89794,255.905,0,180,0,0,0.0005,0.0005,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "uuid": "a0c24184a3d84d69b3b0f409f2c297f4",
+          "title": "ams1117",
+          "displayTitle": "AMS1117"
+        },
+        "footprint": {
+          "uuid": "4c67a5ea5093482eb1aecdb8cf35b93c",
+          "title": "sot-223_l6.5-w3.5-p2.30-ls7.0-br",
+          "displayTitle": "SOT-223_L6.5-W3.5-P2.30-LS7.0-BR"
+        }
+      },
+      {
+        "uuid": "a9a058f611604cada80e19054d745912",
+        "title": "ams1117-3.3v_c55488493",
+        "displayTitle": "AMS1117-3.3V_C55488493",
+        "description": "输出极性:正极;工作电压:15V;输出电压:3.3V;输出电压:3.3V;输出电流:1.2A;输出类型:固定;",
+        "attributes": {
+          "LCSC Part Name": "AMS1117-3.3V",
+          "Supplier Part": "C55488493",
+          "Manufacturer": "TDD(台冠电子)",
+          "Manufacturer Part": "AMS1117-3.3V",
+          "Supplier Footprint": "SOT-223",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/AMS1117-3.3V/59477654.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "b5747f47ff534606871b468d91be14d5",
+          "Designator": "U?",
+          "Footprint": "827a93e1bc994a97a3b8c7ae53e96974",
+          "3D Model": "925194bf9823436183a3e0b978a8d076",
+          "3D Model Title": "SOT-223-4P_L6.5-W3.5-H1.6-LS7.0-P2.30",
+          "3D Model Transform": "279.89794,255.905,0,180,0,0,0.0005,0.0005,0",
+          "Output Configuration": "正极",
+          "Voltage - Supply": "15V",
+          "Output Voltage": "3.3V",
+          "Output Current": "1.2A",
+          "Voltage Dropout": "1.3V@(800mA)",
+          "standby current": "2mA",
+          "Features": "热关断",
+          "Operating Temperature": "-20℃~+125℃",
+          "Output Type": "固定",
+          "Number of Outputs": "1",
+          "Name": "={Manufacturer Part}",
+          "Description": "输出极性:正极;工作电压:15V;输出电压:3.3V;输出电压:3.3V;输出电流:1.2A;输出类型:固定;"
+        },
+        "symbol": {
+          "uuid": "b5747f47ff534606871b468d91be14d5",
+          "title": "ams1117-3.3v_c55488493",
+          "displayTitle": "AMS1117-3.3V_C55488493"
+        },
+        "footprint": {
+          "uuid": "827a93e1bc994a97a3b8c7ae53e96974",
+          "title": "sot-223_l6.3-w3.5-p2.30-ls7.0-br",
+          "displayTitle": "SOT-223_L6.3-W3.5-P2.30-LS7.0-BR"
+        }
+      },
+      {
+        "uuid": "aac52861f0a34ab58f81a159295a51af",
+        "title": "ams1117dt-5.0/tr",
+        "displayTitle": "AMS1117DT-5.0/TR",
+        "description": "输出类型:-;",
+        "attributes": {
+          "LCSC Part Name": "AMS1117DT-5.0/TR",
+          "Supplier Part": "C498128",
+          "Manufacturer": "HGC(华冠)",
+          "Manufacturer Part": "AMS1117DT-5.0/TR",
+          "Supplier Footprint": "TO-263-3",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200529/C498115_F1B584FCE1B357C356168E88DFC160CD.pdf",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "12b1af31ba404f0da46f60c52d4b1908",
+          "Designator": "U?",
+          "Footprint": "4766eb3873aa4527a8269b4afaf113e2",
+          "3D Model": "67786097ab914f09b45982d60b3c0741",
+          "3D Model Title": "TO-263-3_L10.2-W8.7-H4.5-LS14.4-P2.54",
+          "3D Model Transform": "401.574,560.14707,0,90,0,0,-66.973,0.079,0",
+          "Output Type": "-",
+          "Name": "={Manufacturer Part}",
+          "Description": "输出类型:-;"
+        },
+        "symbol": {
+          "uuid": "12b1af31ba404f0da46f60c52d4b1908",
+          "title": "ams1117dt-5.0/tr",
+          "displayTitle": "AMS1117DT-5.0/TR"
+        },
+        "footprint": {
+          "uuid": "4766eb3873aa4527a8269b4afaf113e2",
+          "title": "to-263-3_l8.6-w10.2-p2.54-ls14.4-br",
+          "displayTitle": "TO-263-3_L8.6-W10.2-P2.54-LS14.4-BR"
+        }
+      },
+      {
+        "uuid": "d8fcc31fbced4d528a60107ab6b7f821",
+        "title": "ams1117-1.5-ev",
+        "displayTitle": "AMS1117-1.5-EV",
+        "description": "输出类型:固定;工作电压:12V;输出电压:1.5V;输出电流:1A;电源纹波抑制比(PSRR):60dB@(120Hz);输出极性:正极;",
+        "attributes": {
+          "LCSC Part Name": "AMS1117-1.5-EV",
+          "Supplier Part": "C28642128",
+          "Manufacturer": "",
+          "Manufacturer Part": "AMS1117-1.5-EV",
+          "Supplier Footprint": "SOT-223",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/AMS1117-1.5-EV/30380314.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "a120a980b56f4cb9bfa741ef2b3672ce",
+          "Designator": "U?",
+          "Footprint": "6acb38b627044890bf284a88e0a2a0c8",
+          "3D Model": "a5d8bd6057ad476494aaa5d2996251cb",
+          "3D Model Title": "SOT-223-3_L6.7-W3.7-P2.30-LS7.0-BR_2",
+          "3D Model Transform": "255.905,275.59,0,90,0,0,0,0,0",
+          "Output Type": "固定",
+          "Maximum Input Voltage": "12V",
+          "Output Voltage": "1.5V",
+          "Output Current": "1A",
+          "Power Supply Rejection Ratio (PSRR)": "60dB@(120Hz)",
+          "Output Polarity": "正极",
+          "Name": "={Manufacturer Part}",
+          "Description": "输出类型:固定;工作电压:12V;输出电压:1.5V;输出电流:1A;电源纹波抑制比(PSRR):60dB@(120Hz);输出极性:正极;"
+        },
+        "symbol": {
+          "uuid": "a120a980b56f4cb9bfa741ef2b3672ce",
+          "title": "ams1117-1.5-ev",
+          "displayTitle": "AMS1117-1.5-EV"
+        },
+        "footprint": {
+          "uuid": "6acb38b627044890bf284a88e0a2a0c8",
+          "title": "sot-223-3_l6.7-w3.7-p2.30-ls7.0-br_2",
+          "displayTitle": "SOT-223-3_L6.7-W3.7-P2.30-LS7.0-BR_2"
+        }
+      },
+      {
+        "uuid": "df88d34951a2481e814864baf4c1160d",
+        "title": "ams1117t-1.5",
+        "displayTitle": "AMS1117T-1.5",
+        "description": "输出类型:固定;工作电压:12V;输出电压:1.5V;输出电流:800mA;电源纹波抑制比(PSRR):75dB@(120Hz);输出极性:正极;",
+        "attributes": {
+          "LCSC Part Name": "AMS1117T-1.5",
+          "Supplier Part": "C498137",
+          "Manufacturer": "HGC(华冠)",
+          "Manufacturer Part": "AMS1117T-1.5",
+          "Supplier Footprint": "TO-220",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200513/C498134_8C21BB131D962146A24408F32965F9BA.pdf",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "3bcd4319607f4cba8fc5f25edc552afa",
+          "Designator": "U?",
+          "Footprint": "98be2a8fee534be798c907763165fb1d",
+          "3D Model": "b3c9e38e4428458f8b925050989b538f",
+          "3D Model Title": "TO-220-3_L10.0-W4.5-P2.54-L",
+          "3D Model Transform": "401.574,178.58232,0,0,0,0,0,25.59,-196.85",
+          "Output Type": "固定",
+          "Maximum Input Voltage": "12V",
+          "Output Voltage": "1.5V",
+          "Output Current": "800mA",
+          "Power Supply Rejection Ratio (PSRR)": "75dB@(120Hz)",
+          "Operating Temperature": "-40℃~+125℃@(Tj)",
+          "Output Polarity": "正极",
+          "Number of Outputs": "1",
+          "Name": "={Manufacturer Part}",
+          "Description": "输出类型:固定;工作电压:12V;输出电压:1.5V;输出电流:800mA;电源纹波抑制比(PSRR):75dB@(120Hz);输出极性:正极;"
+        },
+        "symbol": {
+          "uuid": "3bcd4319607f4cba8fc5f25edc552afa",
+          "title": "ams1117t-1.5",
+          "displayTitle": "AMS1117T-1.5"
+        },
+        "footprint": {
+          "uuid": "98be2a8fee534be798c907763165fb1d",
+          "title": "to-220-3_l10.0-w4.5-p2.54-l",
+          "displayTitle": "TO-220-3_L10.0-W4.5-P2.54-L"
+        }
+      },
+      {
+        "uuid": "08d930ccd2874347baba6a9372c61310",
+        "title": "ams1117-3.3-yjlty",
+        "displayTitle": "AMS1117-3.3-YJLTY",
+        "description": "",
+        "attributes": {
+          "LCSC Part Name": "AMS1117-3.3-YJLTY",
+          "Supplier Part": "C9900003397",
+          "Manufacturer": "",
+          "Manufacturer Part": "AMS1117-3.3-YJLTY",
+          "Supplier Footprint": "SOT-223-3",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "1b2ff0c281854153bd16071e6e4dfbcf",
+          "Designator": "U?",
+          "Footprint": "20c29e37a9b84b4197418483096f9c05",
+          "3D Model": "925194bf9823436183a3e0b978a8d076",
+          "3D Model Title": "SOT-223-4P_L6.5-W3.5-H1.6-LS7.0-P2.30",
+          "3D Model Transform": "279.89794,255.905,0,180,0,0,-3.9385,-0.0005,0",
+          "Name": "={Manufacturer Part}",
+          "Description": ""
+        },
+        "symbol": {
+          "uuid": "1b2ff0c281854153bd16071e6e4dfbcf",
+          "title": "ams1117-3.3-yjlty",
+          "displayTitle": "AMS1117-3.3-YJLTY"
+        },
+        "footprint": {
+          "uuid": "20c29e37a9b84b4197418483096f9c05",
+          "title": "sot-223-3_l6.5-w3.4-p2.30-ls7.0-br",
+          "displayTitle": "SOT-223-3_L6.5-W3.4-P2.30-LS7.0-BR"
+        }
+      },
+      {
+        "uuid": "1e9eddb310d243b6a1a66dae5ebcbb0b",
+        "title": "ams1117-2.5-ev",
+        "displayTitle": "AMS1117-2.5-EV",
+        "description": "输出类型:固定;工作电压:12V;输出电压:2.5V;输出电流:1A;电源纹波抑制比(PSRR):60dB@(120Hz);输出极性:正极;",
+        "attributes": {
+          "LCSC Part Name": "AMS1117-2.5-EV",
+          "Supplier Part": "C28642130",
+          "Manufacturer": "",
+          "Manufacturer Part": "AMS1117-2.5-EV",
+          "Supplier Footprint": "SOT-223",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/AMS1117-2.5-EV/30380316.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "59b3ec1f4e1546ddb53d504810616d58",
+          "Designator": "U?",
+          "Footprint": "6acb38b627044890bf284a88e0a2a0c8",
+          "3D Model": "a5d8bd6057ad476494aaa5d2996251cb",
+          "3D Model Title": "SOT-223-3_L6.7-W3.7-P2.30-LS7.0-BR_2",
+          "3D Model Transform": "255.905,275.59,0,90,0,0,0,0,0",
+          "Output Type": "固定",
+          "Maximum Input Voltage": "12V",
+          "Output Voltage": "2.5V",
+          "Output Current": "1A",
+          "Power Supply Rejection Ratio (PSRR)": "60dB@(120Hz)",
+          "Output Polarity": "正极",
+          "Name": "={Manufacturer Part}",
+          "Description": "输出类型:固定;工作电压:12V;输出电压:2.5V;输出电流:1A;电源纹波抑制比(PSRR):60dB@(120Hz);输出极性:正极;"
+        },
+        "symbol": {
+          "uuid": "59b3ec1f4e1546ddb53d504810616d58",
+          "title": "ams1117-2.5-ev",
+          "displayTitle": "AMS1117-2.5-EV"
+        },
+        "footprint": {
+          "uuid": "6acb38b627044890bf284a88e0a2a0c8",
+          "title": "sot-223-3_l6.7-w3.7-p2.30-ls7.0-br_2",
+          "displayTitle": "SOT-223-3_L6.7-W3.7-P2.30-LS7.0-BR_2"
+        }
+      },
+      {
+        "uuid": "1f9c76f5d8ed43a58d9c37ff38a73dbd",
+        "title": "ams1117t-adj",
+        "displayTitle": "AMS1117T-ADJ",
+        "description": "输出类型:-;",
+        "attributes": {
+          "LCSC Part Name": "AMS1117T-ADJ",
+          "Supplier Part": "C498133",
+          "Manufacturer": "HGC(华冠)",
+          "Manufacturer Part": "AMS1117T-ADJ",
+          "Supplier Footprint": "TO-220",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200513/C498134_8C21BB131D962146A24408F32965F9BA.pdf",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "2b26e855f4a24437996d34f03b32f56d",
+          "Designator": "U?",
+          "Footprint": "98be2a8fee534be798c907763165fb1d",
+          "3D Model": "b3c9e38e4428458f8b925050989b538f",
+          "3D Model Title": "TO-220-3_L10.0-W4.5-P2.54-L",
+          "3D Model Transform": "401.574,178.58232,0,0,0,0,0,25.59,-196.85",
+          "Output Type": "-",
+          "Name": "={Manufacturer Part}",
+          "Description": "输出类型:-;"
+        },
+        "symbol": {
+          "uuid": "2b26e855f4a24437996d34f03b32f56d",
+          "title": "ams1117t-adj",
+          "displayTitle": "AMS1117T-ADJ"
+        },
+        "footprint": {
+          "uuid": "98be2a8fee534be798c907763165fb1d",
+          "title": "to-220-3_l10.0-w4.5-p2.54-l",
+          "displayTitle": "TO-220-3_L10.0-W4.5-P2.54-L"
+        }
+      }
+    ]
+  }
+]
