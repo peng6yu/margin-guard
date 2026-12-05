@@ -139,6 +139,25 @@ class TestFallback(unittest.TestCase):
         self.assertEqual(r.source, "none")
         self.assertFalse(r.determined())
 
+    def test_foreign_snapshot_format_is_undetermined(self):
+        """美元快照的 parts 是列表，不是本客户端写的字典形态。
+
+        降级层遇到读不懂的快照必须报 UNDETERMINED，而不是抛 AttributeError。
+        "最差也能如实说算不了"是这套三层设计的前提。
+        """
+        raw = {"fetched_at": "2026-12-05", "parts": [
+            {"product_code": "C1", "price_ladder": [{"qty": 1, "usd": 0.5}]}]}
+        tmp = tempfile.NamedTemporaryFile(
+            "w", suffix=".json", delete=False, encoding="utf-8")
+        try:
+            json.dump(raw, tmp)
+            tmp.close()
+            r = PriceClient(snapshot=tmp.name).query(["C1"])
+            self.assertEqual(r.source, "none")
+            self.assertFalse(r.determined())
+        finally:
+            Path(tmp.name).unlink(missing_ok=True)
+
 
 class TestSnapshotRoundTrip(unittest.TestCase):
     def test_write_then_read(self):

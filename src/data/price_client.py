@@ -172,17 +172,31 @@ class PriceClient:
             return {}, None
         try:
             raw = json.loads(self.snapshot.read_text(encoding="utf-8"))
-        except json.JSONDecodeError:
+        except (json.JSONDecodeError, OSError):
+            return {}, None
+        if not isinstance(raw, dict):
             return {}, None
         stamp = raw.get("fetched_at")
+        parts = raw.get("parts")
+        # 快照可能被换成别的格式（例如美元快照的 parts 是列表）。降级层的
+        # 职责是"读不了就如实说读不了"，不是崩溃——所以这里只认本客户端
+        # 写出的字典形态，其余一律当无快照。
+        if not isinstance(parts, dict):
+            return {}, stamp
         out: dict[str, Quote] = {}
-        for code, p in (raw.get("parts") or {}).items():
-            tiers = tuple(
-                PriceTier(start=int(t["from"]), end=t.get("to"), cny=float(t["cny"]))
-                for t in p.get("ladder") or []
-            )
-            out[code] = Quote(
-                code=code,
+        for code, p in parts.items():
+            if not isinstance(p, dict):
+                continue
+            try:
+                tiers = tuple(
+                    PriceTier(start=int(t["from"]), end=t.get("to"), cny=float(t["cny"]))
+                    for t in p.get("ladder") or []
+                    if isinstance(t, dict) and "from" in t and "cny" in t
+                )
+            except (KeyError, TypeError, ValueError):
+                continue
+            out[str(code)] = Quote(
+                code=str(code),
                 model=p.get("model", ""),
                 package=p.get("package", ""),
                 stock=p.get("stock"),
